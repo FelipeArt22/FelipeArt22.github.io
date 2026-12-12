@@ -1,0 +1,132 @@
+# Felipe Précoma — designer, diretor de arte e criativo generalista / designer, art director and generalist creative
+
+> 42 anos, diretor de arte e brand designer, Curitiba, Brasil. 42, art director and brand designer, Curitiba, Brazil.
+
+Há quase três décadas, transformo estratégia de marca em imagem. Sou Diretor de Arte e Brand Designer, com passagem por agências de propaganda do mercado da região sul do Brasil, dando forma visual a marcas de educação, alimentos e bebidas, hotelaria, indústria automotiva, seguros, saúde, varejo e setor público.
+
+Essa trajetória foi reconhecida em prêmios como Colunistas de Propaganda e Promoção, RPC de Criação, Central de Outdoor e Clube de Criação, além de reconhecimento internacional pelo ACT Responsible (Advertising Community Together, Suíça) e pelo INMA Global Media Awards (Nova York).
+
+Hoje, essa mesma bagagem ganha três frentes: na Guru Apresentações, como sócio-diretor; na Dog and Pony Show, na Califórnia, como Presentation Designer; e em projetos autorais como Diretor de Arte Freelancer, com foco em Branding & Visual Identity para clientes brasileiros e internacionais.
+
+Nos últimos anos, somei um novo instrumento à caixa de ferramentas: a inteligência artificial generativa. Uso geração de imagem e vídeo, engenharia de prompt e pipelines de produção para acelerar a entrega de conteúdo visual sem abrir mão de qualidade e consistência de marca, com a mesma disciplina de sempre, agora em um ritmo que a régua e o pincel nunca alcançariam.
+
+Formação em Ensino Médio Técnico em Publicidade e Propaganda (Colégio Opet), Design Gráfico (Universidade Tuiuti) e Marketing (Universidade Positivo). E nos últimos tempos investi mais de 50 mil dólares em cursos e ferramentas de inteligência artificial para criação e geração de personagens com consistência em diversas poses, motion design, vídeos conceituais, vídeos de produto, vídeos publicitários, 3D, animação de personagens, apresentações, ícones conceituais, famílias de ícones e mais.
+
+## Frentes / What I do
+1. Direção de Arte — Campanhas, anúncios e conteúdo para educação, varejo, automotivo, saúde, alimentos e setor público. Ideia forte, imagem precisa.
+2. IA Generativa — Imagem e vídeo gerados com consistência de marca: personagens em várias poses, vídeos de produto e conceituais, motion, 3D e pipelines de produção.
+3. Design & Branding — Identidades visuais, logotipos e sistemas de marca para clientes brasileiros e internacionais.
+4. Presentation Design — Sócio-diretor na Guru Apresentações e presentation designer na Dog and Pony Show, na Califórnia. Apresentações que vendem a ideia.
+
+## Prêmios / Awards
+- Colunistas de Propaganda e Promoção
+- Clube de Criação
+- RPC de Criação
+- Central de Outdoor
+- ACT Responsible — Suíça
+- INMA Global Media Awards — Nova York
+
+## Páginas / Pages
+- Início / Home: https://felipeart22.github.io/ · https://felipeart22.github.io/en/
+- Trabalhos / Works: https://felipeart22.github.io/trabalhos/
+- Sobre / About: https://felipeart22.github.io/sobre/
+- Contato / Contact: https://felipeart22.github.io/contato/
+
+## Projetos / Projects (88)
+- [Consistência com IA](https://felipeart22.github.io/trabalhos/palo-alto-consistencia/) — Palo Alto Networks · IA Generativa · Os mesmos personagens, a mesma luz e o mesmo mundo em dezenas de imagens feitas com IA
+- [Virais com IA](https://felipeart22.github.io/trabalhos/virais-com-ia/) · IA Generativa · Vídeos curtos e trends feitos com IA para viralizar nas redes
+- [GPT Image 2.5](https://felipeart22.github.io/trabalhos/gpt-image-2-5/) · IA Generativa · Testando um modelo novo de imagem no limite
+- [The Dog & Pony Sideshow](https://felipeart22.github.io/trabalhos/dog-and-pony-sideshow/) — The Dog & Pony Show · IA Generativa · Um circo inteiro de personagens 3D para uma marca de tecnologia
+- [Read a Book](https://felipeart22.github.io/trabalhos/read-a-book/) — Luz Azul Editores · IA Generativa · Leitores dentro das histórias que estão lendo
+- [Mustang Dark Horse](https://felipeart22.github.io/trabalhos/mustang-dark-horse/) — Ford · spec · IA Generativa · Estudo de campanha com IA para o Mustang e a linha elétrica da Ford
+- [Cabeça de Bola](https://felipeart22.github.io/trabalhos/cabeca-de-bola/) · IA Generativa · Repórteres de beira de campo com uma bola no lugar da cabeça
+- [Ensaios com IA](https://felipeart22.github.io/trabalhos/ensaios-com-ia/) · IA Generativa · Moda, retrato e humor em imagens que nenhuma câmera faria
+- [Steal the Show](https://felipeart22.github.io/trabalhos/steal-the-show/) — The Dog & Pony Show · Sites & Apps · O site novo do estúdio, desenhado e programado com IA
+- [Help Us Improve the Show](https://felipeart22.github.io/trabalhos/help-us-improve-the-show/) — The Dog & Pony Show · Sites & Apps · Pesquisa de percepção com clientes, uma pergunta por vez
+- [ARTgrid](https://felipeart22.github.io/trabalhos/artgrid/) · Sites & Apps · Uma ferramenta para montar grades de imagem e vídeo para as redes
+- [AI Authority Drift](https://felipeart22.github.io/trabalhos/netskope-ai-authority-drift/) — Netskope · IA Generativa · Imagens geradas com IA para uma palestra sobre governança de agentes
+- [Horizon 2026](https://felipeart22.github.io/trabalhos/obsidian-horizon-2026/) — Obsidian Security · IA Generativa · Imagens e vídeos gerados com IA para o evento anual da Obsidian Security
+- [ServiceNow Customer Decks](https://felipeart22.github.io/trabalhos/servicenow-customer-decks/) — ServiceNow · Apresentações · Apresentações para reuniões com Disney, NBCUniversal, Delta e outros clientes
+- [Palo Alto Networks E-books](https://felipeart22.github.io/trabalhos/palo-alto-ebooks/) — Palo Alto Networks · Apresentações, Direção de Arte · White papers, guias e e-books de segurança no sistema visual da Palo Alto Networks
+- [Palo Alto Networks AI Imagery](https://felipeart22.github.io/trabalhos/palo-alto-ai-imagery/) — Palo Alto Networks · IA Generativa · Fotos corporativas geradas com IA para apresentações e materiais
+- [Xage Zero Trust](https://felipeart22.github.io/trabalhos/xage-zero-trust/) — Xage Security · Apresentações, IA Generativa · Guia de segurança de identidade para a empresa agêntica, com as imagens 3D feitas com IA
+- [D&P Gift Shop](https://felipeart22.github.io/trabalhos/dog-and-pony-merch/) — The Dog & Pony Show · Branding · Brindes, embalagem e o formulário de presentes do estúdio
+- [The AI Elephant](https://felipeart22.github.io/trabalhos/the-ai-elephant/) — The Dog & Pony Show · IA Generativa · Storyboard e primeiro corte de um filme animado com o elenco do circo
+- [Retratos com IA](https://felipeart22.github.io/trabalhos/retratos-com-ia/) · IA Generativa · Autorretratos e retratos de amigos em cenas impossíveis
+- [Um Personagem, Muitas Poses](https://felipeart22.github.io/trabalhos/personagem-3d/) · IA Generativa · O mesmo personagem 3D em dez situações diferentes
+- [Liquid Type Lab](https://felipeart22.github.io/trabalhos/liquid-type-lab/) · Sites & Apps · Um laboratório de tipografia modular
+- [Pelada Botafogo](https://felipeart22.github.io/trabalhos/pelada-botafogo/) · Sites & Apps · O app da pelada dos amigos
+- [Mesa de Luz](https://felipeart22.github.io/trabalhos/mesa-de-luz/) · Sites & Apps · Triagem do que eu guardo para ler depois
+- [MDL Investimentos](https://felipeart22.github.io/trabalhos/mdl-investimentos/) · Sites & Apps · App de acompanhamento de investimentos
+- [Finanças Précoma](https://felipeart22.github.io/trabalhos/financas-precoma/) · Sites & Apps · As finanças da família em um app
+- [TimeShit](https://felipeart22.github.io/trabalhos/timeshit/) · Sites & Apps · Controle de horas de trabalho
+- [Dodge Challenger SRT Demon 170](https://felipeart22.github.io/trabalhos/dodge-demon-170/) · IA Generativa · O muscle car numa cidade em chamas
+- [Carrossel](https://felipeart22.github.io/trabalhos/carrossel/) · IA Generativa · Um carrossel antigo numa noite de outono
+- [Village](https://felipeart22.github.io/trabalhos/village/) · IA Generativa · Uma aldeia consumida pelo fogo
+- [Microplástico](https://felipeart22.github.io/trabalhos/microplastico/) · IA Generativa · Animais marinhos feitos do plástico que está no mar
+- [Audi nas Nuvens](https://felipeart22.github.io/trabalhos/audi-nas-nuvens/) — Audi · spec · IA Generativa · Estudo de campanha com cavalos correndo sobre nuvens cor-de-rosa
+- [Curtas no Estilo Pixar](https://felipeart22.github.io/trabalhos/curtas-pixar/) · IA Generativa · Um panda no supermercado e um cachorro que espera em casa
+- [Times Square](https://felipeart22.github.io/trabalhos/times-square/) · IA Generativa · Painéis de Times Square com rostos e anúncios inventados
+- [Arquivo IA 2023–2024](https://felipeart22.github.io/trabalhos/arquivo-ia-2023-2024/) · IA Generativa · Dois anos de imagens no Midjourney
+- [Arquivo IA 2025–2026](https://felipeart22.github.io/trabalhos/arquivo-ia-2025-2026/) · IA Generativa · Testes, estudos e imagens soltas dos dois últimos anos
+- [DeckMari](https://felipeart22.github.io/trabalhos/deckmari/) — DeckMari · Branding · A melhor esquina da Vila
+- [Mudar ou Repetir](https://felipeart22.github.io/trabalhos/mudar-ou-repetir/) — Mudar ou Repetir · Branding · Identidade de um podcast sobre recomeços
+- [Lumera](https://felipeart22.github.io/trabalhos/lumera/) — Lumera · Branding · Marca e rótulos de velas aromáticas
+- [Shipwrecked](https://felipeart22.github.io/trabalhos/lionfish-shipwrecked/) — Lionfish Delray Beach · IA Generativa · A campanha de Halloween de um restaurante de frutos do mar
+- [ExpoApras 2023](https://felipeart22.github.io/trabalhos/expoapras-2023/) — APRAS · Branding · Identidade da maior feira de supermercados do Paraná
+- [GeneRaro](https://felipeart22.github.io/trabalhos/generaro/) — GeneRaro · Branding · Marca de um centro de genética
+- [Bello Verde](https://felipeart22.github.io/trabalhos/bello-verde/) — Bello Verde · Branding · Identidade visual para um serviço de jardinagem
+- [$OMA](https://felipeart22.github.io/trabalhos/oma/) — $OMA · Branding · Marca para um banco de investimentos
+- [Calin](https://felipeart22.github.io/trabalhos/calin/) — Calin · Branding · Identidade para uma plataforma financeira digital
+- [Helgud](https://felipeart22.github.io/trabalhos/helgud/) — Helgud · Branding · Marca e embalagem de sucos naturais
+- [Apa PQP!](https://felipeart22.github.io/trabalhos/apa-pqp/) — Bera Lions · Direção de Arte · Cerveja autoral para a copa publicitária Bera Lions
+- [Segmento Sustentável](https://felipeart22.github.io/trabalhos/segmento-sustentavel/) — Segmento · Direção de Arte · Humanidade e natureza são uma coisa só
+- [DETRAN-PR, Governo do Paraná: Letter](https://felipeart22.github.io/trabalhos/detran-pr-governo-do-parana-letter/) — Detran-PR · Governo do Paraná · Direção de Arte · Se dirigir, não digite
+- [Dengue na pandemia](https://felipeart22.github.io/trabalhos/dengue-na-pandemia/) · Direção de Arte · Prevenção à dengue em tempos de pandemia
+- [zaV! store](https://felipeart22.github.io/trabalhos/zav-store/) — zaV! store · Branding · Naming e identidade para uma loja de moda
+- [Encare o verdadeiro sabor do México](https://felipeart22.github.io/trabalhos/encare-o-verdadeiro-sabor-do-mexico/) · Direção de Arte · O calor do México em uma mordida
+- [LOKOMOTIV](https://felipeart22.github.io/trabalhos/lokomotiv/) — Lokomotiv · Branding · Marca para uma agência de soluções em comunicação
+- [RN Training](https://felipeart22.github.io/trabalhos/rn-training/) — RN Training · Branding · Identidade para um estúdio de treinamento funcional
+- [Jogos de Aventura e Natureza](https://felipeart22.github.io/trabalhos/jogos-de-aventura-e-natureza/) · Direção de Arte · Campanha para um festival de esportes de aventura
+- [Todos os terrenos](https://felipeart22.github.io/trabalhos/todos-os-terrenos/) — Dunlop · Direção de Arte · Um pneu para todos os terrenos
+- [Conforto, qualidade e segurança](https://felipeart22.github.io/trabalhos/conforto-qualidade-e-seguranca/) · Direção de Arte · Conforto, qualidade e segurança em uma palavra
+- [Delivery Muffato. Pediu, chegou](https://felipeart22.github.io/trabalhos/delivery-muffato-pediu-chegou/) — Super Muffato · Direção de Arte · Delivery: pediu, chegou
+- [Time passes, except for the Mustang](https://felipeart22.github.io/trabalhos/time-passes-except-for-the-mustang/) — Ford Metropolitana · Direção de Arte · O tempo passa, menos para o Mustang
+- [WIFI grátis](https://felipeart22.github.io/trabalhos/wifi-gratis/) — Super Muffato · Direção de Arte · Wi-fi grátis para comprar pelo app
+- [Sua barrinha no canudo](https://felipeart22.github.io/trabalhos/sua-barrinha-no-canudo/) · Direção de Arte · A barra de cereal que se bebe
+- [Muffato. É bem feito. É bem fresh](https://felipeart22.github.io/trabalhos/muffato-e-bem-feito-e-bem-fresh/) — Super Muffato · Direção de Arte · É bem feito. É bem fresh.
+- [Crianças da década de 40](https://felipeart22.github.io/trabalhos/criancas-da-decada-de-40/) · Direção de Arte · Doe parte do imposto de renda para quem mais precisa
+- [Forteviron. Você sempre pra cima](https://felipeart22.github.io/trabalhos/forteviron-voce-sempre-pra-cima/) — Forteviron · Direção de Arte · Você sempre pra cima
+- [Nutrinho 25 anos](https://felipeart22.github.io/trabalhos/nutrinho-25-anos/) — Nutrinho · Direção de Arte · Promoção de 25 anos com Hotel Transilvânia
+- [A cidade só vai ter olhos pra ele](https://felipeart22.github.io/trabalhos/a-cidade-so-vai-ter-olhos-pra-ele/) — Ford Metropolitana · Direção de Arte · A cidade só vai ter olhos pra ele
+- [Deixe a preguiça de lado](https://felipeart22.github.io/trabalhos/deixe-a-preguica-de-lado/) — Vivamil · Direção de Arte · Deixe a preguiça de lado
+- [Tem coisas que são mais divertidas com cachorro](https://felipeart22.github.io/trabalhos/tem-coisas-que-sao-mais-divertidas-com-cachorro/) · Direção de Arte · Tem coisas que são mais divertidas com cachorro
+- [Baixada 100 anos](https://felipeart22.github.io/trabalhos/baixada-100-anos/) — Arena da Baixada · Direção de Arte · Os 100 anos do estádio Joaquim Américo
+- [Política Cidadã #03](https://felipeart22.github.io/trabalhos/politica-cidada-03/) — Gazeta do Povo · Direção de Arte · Política Cidadã: pequenas atitudes, grandes mudanças
+- [Política Cidadã #02](https://felipeart22.github.io/trabalhos/politica-cidada-02/) — Gazeta do Povo · Direção de Arte · Política Cidadã: o poder está com você
+- [Política Cidadã #01](https://felipeart22.github.io/trabalhos/politica-cidada-01/) — Gazeta do Povo · Direção de Arte · Política Cidadã: informação para mudar
+- [Agarre com a BS Dunlop](https://felipeart22.github.io/trabalhos/agarre-com-a-bs-dunlop/) — BS AutoCenter · Dunlop · Direção de Arte · Promoção com o Homem-Aranha: De Volta ao Lar
+- [Novo Ford Fusion Hybrid](https://felipeart22.github.io/trabalhos/novo-ford-fusion-hybrid/) — Ford Metropolitana · Direção de Arte · Para o meio ambiente, energia mais pura
+- [Opet 40 anos](https://felipeart22.github.io/trabalhos/opet-40-anos/) — Grupo Opet · Direção de Arte · Campanha institucional de 40 anos
+- [O Dom Bosco vai muito Além](https://felipeart22.github.io/trabalhos/o-dom-bosco-vai-muito-alem/) — Grupo Dom Bosco · Direção de Arte · 45 anos de história e de futuro
+- [Inspirada no seu filho, que faz tudo por uma vida](https://felipeart22.github.io/trabalhos/inspirada-no-seu-filho-que-faz-tudo-por-uma-vida/) · Direção de Arte · Inspirada no seu filho, que faz tudo por uma vida
+- [1 em cada 10](https://felipeart22.github.io/trabalhos/1-em-cada-10/) · Direção de Arte · 1 em cada 10
+- [Nada para esconder. Um mundo para mostrar](https://felipeart22.github.io/trabalhos/nada-para-esconder-um-mundo-para-mostrar/) — Grupo Opet · Direção de Arte · Nada para esconder. Um mundo para mostrar.
+- [Aqui seu Ford novo é só alegria](https://felipeart22.github.io/trabalhos/aqui-seu-ford-novo-e-so-alegria/) — Ford Metropolitana · Direção de Arte · Aqui seu Ford novo é só alegria
+- [Meu mundo também é seu. O Dom Bosco é para você](https://felipeart22.github.io/trabalhos/meu-mundo-tambem-e-seu-o-dom-bosco-e-para-voce/) — Grupo Dom Bosco · Direção de Arte · Meu mundo também é seu
+- [Bom Gourmet](https://felipeart22.github.io/trabalhos/bom-gourmet/) — Gazeta do Povo · Direção de Arte · Bom Gourmet
+- [Naturalmente doce](https://felipeart22.github.io/trabalhos/naturalmente-doce/) — Biofit · Direção de Arte · Naturalmente doce
+- [Esta cidade não é uma cidade](https://felipeart22.github.io/trabalhos/esta-cidade-nao-e-uma-cidade/) — Dunlop · Direção de Arte · Esta cidade não é uma cidade
+- [Workshop de Leitura](https://felipeart22.github.io/trabalhos/workshop-de-leitura/) — Gazeta do Povo · Direção de Arte · Workshop Ler & Contar Histórias
+- [Caixinha de Atitude](https://felipeart22.github.io/trabalhos/caixinha-de-atitude/) — Gazeta do Povo · Direção de Arte · Personalidades que usam o talento pela cidade
+- [Perdeu](https://felipeart22.github.io/trabalhos/perdeu/) · Direção de Arte · Perdeu
+- [nosso futebol clube](https://felipeart22.github.io/trabalhos/nosso-futebol-clube/) — Gazeta do Povo · Direção de Arte · Lançamento do app Nosso Futebol Clube
+
+## Logos (108) — https://felipeart22.github.io/trabalhos/?cat=logos
+Arena Brasil · Brunetta, Krüger de Lima & Treglia · Brain · GBS Turismo · Liquida Curitiba · Metropolitana 45 anos · Missão Eco · OldCare · Prêmio CASEM · Pró-Renal Brasil · SOS Computer Express · Tempero · Assis Supermercados · ACP — Associação Comercial do Paraná · Clube Botafogo Curitiba Padel · Sesi Batel 10 anos · Fiesta Mexicana · Kinderplatz · Lokomotiv · Zero Estoque Metropolitana · Prêmio Zilda Arns · SoftwareSul · Tudo Padel · UniSEB · Ana Rosa · Alquimia · Curitiba 85 anos · Cidade Mirim · Expotran · FACIAP 50 anos · Beta Construções · Petrobras Comunidades · Pró-Voto · Rede de Amigos · Versailles Engenharia · CASEM · Construa Tranquilo · Estamos Ligados · Green Fair · Integrity Consulting · ITA · Lady Center · Mini Mix · Publiway · Seleção dos Sonhos · Speed Polimentos · Web.planefi · Bio Consult · Comércio Vivo · Congresso Paranaense de Direito Administrativo · FICMA · Medimax · Mustang Meeting · O Papel da Cidade na Segurança Pública · Pousada Porto do Sol · Programa Pró-Sustentabilidade Empresarial · Stacks · Tô Dentro · Adalberto Luiz Précoma · Animale · Base Coworking · Fiel Consultoria · HospitaSul · 50 anos · Cilar Imobiliária · Mata Viva · Salão Marly · SensorPark · Vila do Monge · Anima · Arqueiros das Araucárias · AX Intelligence Research · Brunetta & Vieira · EuroCopy · Nanabacana · Nazca · Pomelo Foods · Prêmio Jovem da Paz · Any Rocha · Buzz · Casa das Plantas · Farmácias Descontão · Gui Nóbrega · Caboracy Kosop · Lötschental · Oceantek · Pernas de Pauta FC · Profilática · Sefe Educação · TecFato · Guru · Ilumina Gestão · Kosop Clínica Médica · Nosso Futebol Clube · Papo de Estudante · Produto de Cooperativa · Segmento · StreetCar · Trust · Vila Nova 1915/2015 · Vivax
+
+## Contato / Contact
+- https://www.instagram.com/felipe.precoma/
+- https://www.behance.net/felipeprecoma
+- https://www.linkedin.com/in/felipeprecoma/
+- felipeart@me.com
