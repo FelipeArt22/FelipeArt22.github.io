@@ -38,7 +38,16 @@ Minha formação reúne Publicidade e Propaganda (Colégio Opet), Design Gráfic
 - Sobre / About: https://felipeart22.github.io/sobre/
 - Contato / Contact: https://felipeart22.github.io/contato/
 
-## Projetos / Projects (88)
+## Projetos / Projects (97)
+- [Mimecast F1](https://felipeart22.github.io/trabalhos/mimecast-f1/) — Mimecast · IA Generativa · A marca na pista, do grid à bandeirada
+- [Carros com IA](https://felipeart22.github.io/trabalhos/carros-com-ia/) · IA Generativa · Carros em cena: estúdio, estrada, cidade e fantasia
+- [Canecas Sinceronas](https://felipeart22.github.io/trabalhos/canecas-sinceronas/) — Made Decoração · IA Generativa · Frases sinceras para começar o dia
+- [Imagens com IA](https://felipeart22.github.io/trabalhos/imagens-com-ia/) · IA Generativa · Retratos, produtos e ideias para campanhas
+- [Vídeos autorais](https://felipeart22.github.io/trabalhos/videos-autorais/) · IA Generativa · Filmes pessoais feitos com IA, da família ao palco
+- [Stand Cisco](https://felipeart22.github.io/trabalhos/stand-cisco/) — Cisco · IA Generativa · Estande de feira para a linha de segurança física
+- [Ícones 3D](https://felipeart22.github.io/trabalhos/icones-3d/) · IA Generativa · Um sistema de ícones para segurança e IA
+- [Human Impact Report](https://felipeart22.github.io/trabalhos/abstract-human-impact/) — Abstract · Apresentações · O impacto humano de decisões políticas, em dados
+- [Implante de Joelho](https://felipeart22.github.io/trabalhos/implante-de-joelho/) · IA Generativa · Um dispositivo médico mostrado como produto
 - [Consistência com IA](https://felipeart22.github.io/trabalhos/palo-alto-consistencia/) — Palo Alto Networks · IA Generativa · Os mesmos personagens, a mesma luz e o mesmo mundo em dezenas de imagens feitas com IA
 - [Virais com IA](https://felipeart22.github.io/trabalhos/virais-com-ia/) · IA Generativa · Vídeos curtos e trends feitos com IA para viralizar nas redes
 - [GPT Image 2.5](https://felipeart22.github.io/trabalhos/gpt-image-2-5/) · IA Generativa · Testando um modelo novo de imagem no limite
@@ -51,15 +60,15 @@ Minha formação reúne Publicidade e Propaganda (Colégio Opet), Design Gráfic
 - [Help Us Improve the Show](https://felipeart22.github.io/trabalhos/help-us-improve-the-show/) — The Dog & Pony Show · Sites & Apps · Pesquisa de percepção com clientes, uma pergunta por vez
 - [ARTgrid](https://felipeart22.github.io/trabalhos/artgrid/) · Sites & Apps · Uma ferramenta para montar grades de imagem e vídeo para as redes
 - [AI Authority Drift](https://felipeart22.github.io/trabalhos/netskope-ai-authority-drift/) — Netskope · IA Generativa · Imagens geradas com IA para uma palestra sobre governança de agentes
-- [Horizon 2026](https://felipeart22.github.io/trabalhos/obsidian-horizon-2026/) — Obsidian Security · IA Generativa · Imagens e vídeos gerados com IA para o evento anual da Obsidian Security
+- [Horizon 2026](https://felipeart22.github.io/trabalhos/obsidian-horizon-2026/) — Obsidian Security · IA Generativa · Vídeo gerado com IA para o evento anual da Obsidian Security
 - [ServiceNow Customer Decks](https://felipeart22.github.io/trabalhos/servicenow-customer-decks/) — ServiceNow · Apresentações · Apresentações para reuniões com Disney, NBCUniversal, Delta e outros clientes
 - [Palo Alto Networks E-books](https://felipeart22.github.io/trabalhos/palo-alto-ebooks/) — Palo Alto Networks · Apresentações, Direção de Arte · White papers, guias e e-books de segurança no sistema visual da Palo Alto Networks
 - [Palo Alto Networks AI Imagery](https://felipeart22.github.io/trabalhos/palo-alto-ai-imagery/) — Palo Alto Networks · IA Generativa · Fotos corporativas geradas com IA para apresentações e materiais
-- [Xage Zero Trust](https://felipeart22.github.io/trabalhos/xage-zero-trust/) — Xage Security · Apresentações, IA Generativa · Guia de segurança de identidade para a empresa agêntica, com as imagens 3D feitas com IA
+- [Xage Zero Trust](https://felipeart22.github.io/trabalhos/xage-zero-trust/) — Xage Security · IA Generativa · Imagens com IA para a segurança de infraestrutura crítica
 - [D&P Gift Shop](https://felipeart22.github.io/trabalhos/dog-and-pony-merch/) — The Dog & Pony Show · Branding · Brindes, embalagem e o formulário de presentes do estúdio
 - [The AI Elephant](https://felipeart22.github.io/trabalhos/the-ai-elephant/) — The Dog & Pony Show · IA Generativa · Storyboard e primeiro corte de um filme animado com o elenco do circo
 - [Retratos com IA](https://felipeart22.github.io/trabalhos/retratos-com-ia/) · IA Generativa · Autorretratos e retratos de amigos em cenas impossíveis
-- [Um Personagem, Muitas Poses](https://felipeart22.github.io/trabalhos/personagem-3d/) · IA Generativa · O mesmo personagem 3D em dez situações diferentes
+- [Um Personagem, Muitas Poses](https://felipeart22.github.io/trabalhos/personagem-3d/) · IA Generativa · O mesmo personagem 3D em seis situações diferentes
 - [Liquid Type Lab](https://felipeart22.github.io/trabalhos/liquid-type-lab/) · Sites & Apps · Um laboratório de tipografia modular
 - [Pelada Botafogo](https://felipeart22.github.io/trabalhos/pelada-botafogo/) · Sites & Apps · O app da pelada dos amigos
 - [Mesa de Luz](https://felipeart22.github.io/trabalhos/mesa-de-luz/) · Sites & Apps · Triagem do que eu guardo para ler depois
